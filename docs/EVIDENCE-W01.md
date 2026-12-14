@@ -1,0 +1,2 @@
+# Wave 01 evidence
+Base f7ec3d8663113c29ce6837e6d45a2a9d4900681b. The exact validator function body was directly exercised in the authoring JavaScript execution environment: 18 positive/negative cases matched expected acceptance. Committed Node test harness authored, not yet executed in a Node process or CI. No VM, ABI implementation, isolation or integration claim. No workflow added to avoid triggering additional jobs.
