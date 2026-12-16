@@ -1,0 +1,3 @@
+# Handover / Betriebsübergabe
+
+Maintainer: repository owner. Checkout reviewed revision; inspect [scripts](SCRIPTS.md), [plan](PLAN.md), and [handoff](HANDOFF.md). Local command: `node --test tests/*.test.mjs`. Documentation audit: `python3 scripts/check_cockpit.py` (Python 3.10+ and Git). Do not run deployment, network, hardware or release operations without approval. Restore via Git history if documentation fails. Update evidence and script catalog whenever paths change. Open gaps: Preserve the historical regression suite; add producer/consumer roundtrip tests, then review ABI, limits and isolation separately. DE: Keine produktive Freigabe; Betrieb und Pflege verbleiben beim Repository-Owner.

@@ -1,0 +1,3 @@
+# Handoff / Aufgabenübergabe
+
+Task: CryPGRuntime documentation cockpit. Owner: repository maintainer; next owner: reviewer (role, not an invoked agent). Source: `b97fdf02d23b78918276da4ad56a88d92575954c`. Target: current docs branch HEAD; inspect PR before acting. Allowed paths: README.md, docs/cockpit/, assets/cockpit/, scripts/check_cockpit.py. Acceptance: preserve original documentation, verify links, audit scripts, inspect mobile/desktop rendering, keep implementation and CI unchanged. Evidence: [progress](PROGRESS.md). Rollback: close draft or revert only this documentation commit. DE: Keine private Datenübertragung oder ungeprüfte Zusammenführung.
